@@ -4,7 +4,7 @@
         <Name>PPARd - Peroxisome Proliferator-Activated Receptor delta model (ONTOX)</Name>
         <Key>PPARD_ONTOX</Key>
         <Summary>Classification model (active/inactive) or interaction with PPARd (ChEMBL)</Summary>
-        <Version>1.0.0</Version>
+        <Version>1.1.3</Version>
     </Version>
     
     <Vega>

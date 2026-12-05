@@ -4,7 +4,7 @@
         <Name>PPARa - Peroxisome Proliferator-Activated Receptor alpha model (ONTOX)</Name>
         <Key>PPARA_ONTOX</Key>
         <Summary>Classification model (active/inactive) or interaction with PPARa (ChEMBL)</Summary>
-        <Version>1.0.0</Version>
+        <Version>1.1.3</Version>
     </Version>
     
     <Vega>
