@@ -13,8 +13,7 @@ import java.util.List;
  * nitrogen perceived or not, with small changes in minHsOH, gmax and AATS7p), so LogHLt is 0.746 or 0.729. The cause
  * is identity-hash iteration order in the standardization and aromaticity perception of the old CDK inside
  * PadelFullLib. Through PadelService the test is stable, because the service always receives the same sequence of
- * molecules from a fresh process; if it turns red on that molecule only, it is this issue. Details and measurements in
- * VEGA-insilico-core {@code docs/models-dependency-analysis.md}.
+ * molecules from a fresh process; if it turns red on that molecule only, it is this issue.
  */
 public class TotalHLQsarinsRegressionTest extends ModelRegressionTest {
 
