@@ -12,16 +12,14 @@
     <artifactId>VegaModels-LogK</artifactId>
     <version>1.0.1</version>
 
-
-
     <name>Plasma Protein Binding - LogK (IRFMN)</name>
     <description>
         Plasma Protein Binding fraction unbound expressed as LogK quantitative prediction
     </description>
 
-    <dependencies>
-
-    </dependencies>
-
+    <properties>
+        <!-- points to the model Java class, needed for the TS deployment procedure -->
+        <model.name.arg>insilico.logk.ismLogK</model.name.arg>
+    </properties>
 
 </project>
